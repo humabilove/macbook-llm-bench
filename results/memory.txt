@@ -1,0 +1,18 @@
+models/qwen2.5-0.5b-instruct-q4_k_m.gguf
+           644612096  maximum resident set size
+           199525672  peak memory footprint
+models/qwen2.5-0.5b-instruct-q8_0.gguf
+           825229312  maximum resident set size
+           198411680  peak memory footprint
+models/qwen2.5-1.5b-instruct-q4_k_m.gguf
+          1271627776  maximum resident set size
+           210552536  peak memory footprint
+models/qwen2.5-1.5b-instruct-q8_0.gguf
+          2035859456  maximum resident set size
+           209963312  peak memory footprint
+models/qwen2.5-3b-instruct-q4_k_m.gguf
+          2233417728  maximum resident set size
+           218646976  peak memory footprint
+models/qwen2.5-3b-instruct-q8_0.gguf
+          3670228992  maximum resident set size
+           220974632  peak memory footprint

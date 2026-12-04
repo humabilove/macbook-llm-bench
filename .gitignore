@@ -1,0 +1,6 @@
+# Local model links (the GGUF files live in the Hugging Face cache)
+models/
+# Python environment
+.venv/
+__pycache__/
+.DS_Store
