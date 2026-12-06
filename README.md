@@ -9,7 +9,7 @@ I measured prompt-processing speed, generation speed and memory use of Qwen2.5 (
 
 1. **Token generation is limited by memory bandwidth.** To generate each token the model reads roughly all of its weights once, so speed ≈ bandwidth ÷ model size (dashed line). Bigger files get closer to that line: the effective bandwidth rises from 144 GB/s for the smallest file to 242 GB/s for the largest, 89% of the M4 Pro's 273 GB/s. Q4_K_M sits a little further below the line than Q8_0, likely because unpacking 4-bit weights costs extra compute.
 2. **4-bit quantization helps generation more as models grow.** Q4_K_M generates 6% faster than Q8_0 at 0.5B, 40% faster at 1.5B and 48% faster at 3B. Prompt processing behaves differently: it is compute-bound, and there Q8_0 is 4-7% *faster*.
-3. **Memory use ≈ model file size + about 0.2 GB** for these short runs, so the file size alone tells you whether a model fits. On this 24 GB machine, Metal reports about 19 GB usable by the GPU.
+3. **Memory use ≈ model file size + 0.1-0.2 GB** for these short runs, so the file size alone tells you whether a model fits. On this 24 GB machine, Metal reports about 19 GB usable by the GPU.
 
 ## Setup
 
